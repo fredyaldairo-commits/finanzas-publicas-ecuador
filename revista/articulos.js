@@ -9,7 +9,8 @@ window.ARTICULOS = [
     autor: "Freddy Ortega",
     resumen: "Entre 2000 y agosto de 2026, por cada dólar que entró al sector público salieron 1,09. Ingresos, gastos, déficit y crecimiento del PIB de cada gobierno, de Gustavo Noboa a Daniel Noboa.",
     url: "../ganamos-o-gastamos/",
-    portada: "fiscal"
+    portada: "fiscal",
+    imagen: "img/balanza.svg"
   },
   {
     titulo: "¿La minería, futuro económico del Ecuador?",
