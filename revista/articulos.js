@@ -1,4 +1,4 @@
-// Lista de publicaciones de la revista. Para publicar algo nuevo, agrega un
+// Lista de publicaciones del blog. Para publicar algo nuevo, agrega un
 // objeto al inicio de esta lista (el más reciente primero).
 // secciones válidas: "Economía", "Minería", "Finanzas públicas", "Comercio exterior", "Datos"
 window.ARTICULOS = [
