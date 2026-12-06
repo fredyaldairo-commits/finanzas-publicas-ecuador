@@ -3,6 +3,15 @@
 // secciones válidas: "Economía", "Minería", "Finanzas públicas", "Comercio exterior", "Datos"
 window.ARTICULOS = [
   {
+    titulo: "¿Ganamos más o gastamos más?",
+    secciones: ["Economía", "Finanzas públicas", "Datos"],
+    fecha: "5 de diciembre de 2026",
+    autor: "Freddy Ortega",
+    resumen: "Entre 2000 y agosto de 2026, por cada dólar que entró al sector público salieron 1,09. Ingresos, gastos, déficit y crecimiento del PIB de cada gobierno, de Gustavo Noboa a Daniel Noboa.",
+    url: "../ganamos-o-gastamos/",
+    portada: "fiscal"
+  },
+  {
     titulo: "¿La minería, futuro económico del Ecuador?",
     secciones: ["Economía", "Minería", "Comercio exterior"],
     fecha: "5 de diciembre de 2026",
