@@ -44,6 +44,7 @@
 .cta{display:inline-block;margin-top:14px;padding:12px 18px;background:var(--grad);border:1px solid #d5dc7a;border-radius:6px;font:600 15px "Inter",sans-serif;text-decoration:none;color:var(--ink)}
 .coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
 .fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
+.flinks{list-style:none;padding:0;margin:10px 0 16px;display:grid;gap:8px}.flinks li{padding:10px 14px;border-left:4px solid #c7d40d;background:var(--suave)}.flinks a{font-weight:600;color:var(--ink);text-decoration:none}.flinks a:hover{text-decoration:underline}.flinks span{display:block;font-size:13px;color:var(--mut)}
 .volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
 .share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
 </style>
@@ -190,6 +191,8 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 
 <div class="fuentes note">
 <p><b>Fuentes:</b> Banco Central del Ecuador, Operaciones del Sector Público No Financiero (millones de dólares, 2012–agosto 2026); BCE y Ministerio de Economía y Finanzas (2000–2011); BCE, series retropoladas de cuentas nacionales 1965–2024.</p>
+<p><b>Enlaces a las fuentes</b></p>
+<ul class="flinks"><li><a href="../datos/#finanzas" target="_blank" rel="noopener">Descargar los datos de este artículo</a> <span>CSV y Excel originales del BCE usados en los gráficos.</span></li><li><a href="https://www.bce.fin.ec/" target="_blank" rel="noopener">Banco Central del Ecuador</a> <span>Operaciones del SPNF, deuda externa y cuentas nacionales.</span></li><li><a href="https://www.finanzas.gob.ec/" target="_blank" rel="noopener">Ministerio de Economía y Finanzas</a> <span>Estadísticas fiscales y boletines de deuda pública.</span></li><li><a href="../" target="_blank" rel="noopener">Tablero de finanzas públicas mes a mes</a> <span>Serie mensual 2000–2026 con semáforo por gobierno.</span></li></ul>
 <p>Elaboración: Freddy Ortega, con datos públicos.</p>
 <a class="volver" href="../revista/">← Volver a la portada</a>
 </div>
