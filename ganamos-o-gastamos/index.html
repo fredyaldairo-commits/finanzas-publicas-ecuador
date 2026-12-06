@@ -7,10 +7,11 @@
 <meta name="description" content="Ingresos y gastos del sector público del Ecuador por periodo presidencial, 2000–2026, con el crecimiento del PIB de cada gobierno. Por Freddy Ortega.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../revista/estilo.css?v=6">
+<link rel="stylesheet" href="../revista/estilo.css?v=12">
 <style>
 .art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
 .lede{font-size:19px;line-height:1.7;margin:28px 0 0}
+.lede2{font-size:19px;line-height:1.7;margin:18px 0 0}
 .lede::first-letter{float:left;font:700 64px/.85 "Oswald",sans-serif;color:var(--cobre);margin:6px 10px 0 0}
 .kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:1px;background:var(--line);border:1px solid var(--line);margin:30px 0 0}
 .kpis div{background:#fff;padding:16px}
@@ -53,29 +54,21 @@
 <div><b>EL CENTRO DEL MUNDO</b><span>Revista para curiosos</span></div></a>
 </div></header>
 <nav class="nav" aria-label="Secciones"><div class="wrap">
-<a href="../revista/">Portada</a><a href="../revista/#economia">Economía</a><a href="../revista/#mineria">Minería</a><a href="../revista/#finanzas-publicas" class="on">Finanzas públicas</a><a href="../revista/#comercio-exterior">Comercio exterior</a><a href="../revista/#datos">Datos</a>
+<a href="../revista/">Portada</a><a href="../revista/#economia">Economía</a><a href="../revista/#mineria">Minería</a><a href="../revista/#finanzas-publicas" class="on">Finanzas públicas</a><a href="../revista/#comercio-exterior">Comercio exterior</a><a href="../datos/">Datos</a>
 </div></nav>
 
 <article class="art">
 <p class="cat">ECONOMÍA · FINANZAS PÚBLICAS</p>
-<h1 class="tit">¿<span style="color:#3f4c0a;background:linear-gradient(transparent 62%,#e2e98f 62%)">Ganamos</span> más o <span style="color:#d0612c;background:linear-gradient(transparent 62%,#f8dcd2 62%)">gastamos</span> más?</h1>
+<h1 class="tit">¿Ganamos más o gastamos más?</h1>
 <p class="meta">5 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
-<div class="share" aria-label="Compartir">
-<span>Compartir:</span>
-<button type="button" data-sh="native">Compartir</button>
-<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
-<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
-<a data-sh="x" target="_blank" rel="noopener">X</a>
-<button type="button" data-sh="copy">Copiar enlace</button>
-<span class="ok" aria-live="polite"></span>
-</div>
-<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
-document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
-q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
-const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
-q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
 
 <figure class="ilu" style="margin:26px 0 0"><img src="../revista/img/balanza.jpg" alt="Balanza antigua inclinada: pocas monedas de un lado y sacos de dinero del otro" width="1400" height="781"><figcaption>Por cada dólar que entró al sector público entre 2000 y 2026, salieron 1,09. Imagen ilustrativa.</figcaption></figure>
+
+
+<p class="lede">Entre 2000 y agosto de 2026, el sector público no financiero del Ecuador ingresó USD 744.072 millones y gastó USD 808.410 millones: por cada dólar que entró, salieron 1,09. La respuesta corta es que gastamos más, y casi siempre desde 2009. Los tres gobiernos que siguieron a la dolarización, Gustavo Noboa, Lucio Gutiérrez y Alfredo Palacio, cerraron sus periodos con superávit y la economía creció cerca de 4,8% al año. Rafael Correa administró el mayor volumen de ingresos de la historia gracias al auge petrolero y tuvo superávit en 2007 y 2008, pero cerró su década gastando 12,6% más de lo que ingresó, con un déficit promedio de 4,5% del PIB y un crecimiento de 3,8% anual. Lenín Moreno mantuvo una relación parecida (1,13) en medio de la caída del petróleo, el ajuste con el FMI y la pandemia, y el PIB se contrajo 0,7% por año. Guillermo Lasso redujo la brecha a 1,04 con el rebote de 2021 y un crecimiento promedio de 5,7%. Daniel Noboa, hasta agosto de 2026, también está en 1,04: su 2024 tuvo apagones y una caída del PIB de 1,9%, pero 2026 va con superávit. Sumados, los déficits desde 2007 llegan a unos USD 67.400 millones, que se cubrieron con deuda. Los datos dejan un patrón: en los años de bonanza el gasto sube con los ingresos, y cuando los ingresos caen, el gasto tarda mucho más en bajar.</p>
+<p class="lede2"><strong>¿Por qué importa tener déficit?</strong> Cuando el Estado gasta más de lo que ingresa, la diferencia se cubre con deuda, y esa deuda se paga después con intereses. Un déficit no es malo en sí mismo: si financia inversión productiva, como energía, carreteras, agua o educación, esa obra puede generar el crecimiento y los impuestos que luego la pagan. El problema es el gasto público excesivo sin inversión. Cuando el déficit cubre sobre todo sueldos, bienes y servicios o subsidios, la deuda se acumula sin aumentar la capacidad del país para pagarla, y cada año una parte mayor del presupuesto se va en intereses en lugar de salud, educación o seguridad.</p>
+<p class="lede2">Eso es lo que muestran los datos. Entre 2007 y 2016 el déficit vino acompañado de mucha inversión: el gasto de capital llegó a ser el 32% del gasto público con Rafael Correa, el nivel más alto de la serie, y los intereses apenas pesaban 2,7% tras la recompra de deuda de 2008 y 2009. Desde 2017 el déficit siguió, pero la inversión cayó: 22% con Lenín Moreno, 19% con Guillermo Lasso y 16% con Daniel Noboa, mientras el gasto corriente pasó de absorber el 77% de los ingresos a cerca del 88%. La deuda externa pública, que era de USD 10.452 millones en enero de 2008 (17% del PIB), subió a USD 26.897 millones al final del gobierno de Correa, a USD 45.388 millones (42% del PIB) al final del de Moreno, en medio de la pandemia y el programa con el FMI, y llegó a USD 53.445 millones en agosto de 2026, estable en torno al 40% del PIB desde 2023. Hoy los intereses ya son el 6,5% del gasto, más del doble que hace una década.</p>
+<p class="lede2">En resumen, el Ecuador pasó de tener superávit con poca inversión (2000–2006), a déficit con mucha inversión (2007–2016), y después a déficit con poca inversión y más intereses (2017–2025), la combinación más difícil de sostener. Invertir tampoco garantiza nada por sí solo: el retorno depende del costo, la calidad y la utilidad de cada obra. Y no todo depende de quién gobierna: el precio del petróleo, la pandemia y la dolarización pesan tanto como las decisiones de cada gobierno. La pregunta que dejan los datos no es solo cuánto gastamos, sino en qué.</p>
 
 <figure class="heroc" style="margin-left:0;margin-right:0">
 <p class="t">Ingresos y gastos del sector público, millones de USD por año</p>
@@ -83,9 +76,6 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 <div class="fig"><canvas id="h" role="img" aria-label="Ingresos y gastos del sector público no financiero del Ecuador por año, 2000 a 2026, con franjas por presidente"></canvas></div>
 <p class="note" style="margin:6px 0 0">Franjas: gobierno que estuvo la mayor parte del año. 2026: enero a agosto.</p>
 </figure>
-
-<p class="lede">Entre 2000 y agosto de 2026, el sector público no financiero del Ecuador ingresó USD 744.072 millones y gastó USD 808.410 millones: por cada dólar que entró, salieron 1,09. La respuesta corta es que gastamos más, y casi siempre desde 2009. Los tres gobiernos que siguieron a la dolarización, Gustavo Noboa, Lucio Gutiérrez y Alfredo Palacio, cerraron sus periodos con superávit y la economía creció cerca de 4,8% al año. Rafael Correa administró el mayor volumen de ingresos de la historia gracias al auge petrolero y tuvo superávit en 2007 y 2008, pero cerró su década gastando 12,6% más de lo que ingresó, con un déficit promedio de 4,5% del PIB y un crecimiento de 3,8% anual. Lenín Moreno mantuvo una relación parecida (1,13) en medio de la caída del petróleo, el ajuste con el FMI y la pandemia, y el PIB se contrajo 0,7% por año. Guillermo Lasso redujo la brecha a 1,04 con el rebote de 2021 y un crecimiento promedio de 5,7%. Daniel Noboa, hasta agosto de 2026, también está en 1,04: su 2024 tuvo apagones y una caída del PIB de 1,9%, pero 2026 va con superávit. Sumados, los déficits desde 2007 llegan a unos USD 67.400 millones, que se cubrieron con deuda. Gastar más no siempre es malo, porque una parte fue inversión pública, y no todo depende de quién gobierna: el precio del petróleo, la pandemia y la dolarización pesan tanto como las decisiones de cada gobierno. Aun así, los datos dejan un patrón: en los años de bonanza el gasto sube con los ingresos, y cuando los ingresos caen, el gasto tarda mucho más en bajar.</p>
-
 <div class="kpis">
 <div><b>1,09</b><small>Dólares gastados por cada dólar ingresado, 2000–2026</small></div>
 <div><b>17 años</b><small>Seguidos con déficit, de 2009 a 2025</small></div>
@@ -105,30 +95,11 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 
 <section class="blk">
 <p class="cat">DEUDA E INVERSIÓN</p>
-<h2>El déficit se paga con deuda: importa en qué se gasta</h2>
-<div class="txt2">
-<p>Cuando el Estado gasta más de lo que ingresa, la diferencia se cubre con deuda, y esa deuda se paga después con intereses. Un déficit puede justificarse si financia inversión que hace crecer la economía, como carreteras, energía, agua o escuelas, porque esa obra ayuda a generar los ingresos para pagarla. El problema aparece cuando el déficit financia sobre todo gasto corriente, como sueldos, bienes y servicios o subsidios: la deuda queda, pero no deja nada que aumente la capacidad de pagarla, y cada año una parte mayor del presupuesto se va en intereses en lugar de servicios.</p>
-<p>Los datos del Ecuador muestran ese giro. El gasto de capital (inversión y transferencias de capital) llegó a ser el 32% del gasto durante el gobierno de Rafael Correa y bajó a 16% con Daniel Noboa. Al mismo tiempo, el gasto corriente pasó de absorber el 77% de los ingresos a casi el 88%, y los intereses subieron de 2,7% a 6,5% del gasto total. La deuda externa pública pasó de USD 10.452 millones en enero de 2008 a USD 53.445 millones en agosto de 2026. Invertir tampoco garantiza nada por sí solo: el retorno depende del costo, la calidad y la utilidad de cada obra.</p>
-</div>
+<h2>La deuda y en qué se gastó</h2>
+<p class="sub">La deuda externa pública, el peso del gasto de capital, los intereses y el gasto corriente frente a los ingresos, año por año y coloreados por gobierno.</p>
 <div class="row"><button data-d="deuda" class="on">Deuda externa pública</button><button data-d="cap">Gasto de capital</button><button data-d="int">Intereses</button><button data-d="cur">Gasto corriente / ingresos</button></div>
 <div class="fig"><canvas id="dch" role="img" aria-label="Deuda externa pública, gasto de capital, intereses y gasto corriente del Ecuador por año"></canvas></div>
 <p class="note" id="dnote"></p>
-</section>
-
-<section class="blk">
-<p class="cat">LECTURA POR GOBIERNO</p>
-<h2>Qué dicen los datos de cada periodo</h2>
-<div class="lect">
-<div><h3>Gustavo Noboa · 2000–2003</h3><p>Asumió en plena crisis bancaria y con la dolarización recién adoptada. Los intereses de la deuda se llevaban el 19% del gasto, el más alto de la serie, y aun así cerró con un pequeño superávit y un gasto de capital de 25%.</p></div>
-<div><h3>Lucio Gutiérrez · 2003–2005</h3><p>Superávit de USD 1.435 millones y crecimiento de 4,8% anual. Fue el periodo con mayor peso de sueldos en el gasto (35%), mientras los intereses bajaban a 11%.</p></div>
-<div><h3>Alfredo Palacio · 2005–2007</h3><p>Mantuvo el superávit y el crecimiento cercano a 4,9%, con un gasto de capital de 20% y los intereses ya por debajo del 9% del gasto.</p></div>
-<div><h3>Rafael Correa · 2007–2017</h3><p>Administró los ingresos más altos de la historia por el precio del petróleo y destinó el 32% del gasto a capital, el mayor nivel de la serie, con obras como centrales hidroeléctricas y carreteras. Tras la recompra de deuda de 2008–2009 los intereses bajaron a 2,7% del gasto. Pero desde 2009 hubo déficit todos los años y la deuda externa pública subió de USD 10.452 millones (17% del PIB) a USD 26.897 millones (26%) al terminar su mandato; el mayor salto fue desde 2014, cuando empezó a caer el petróleo.</p></div>
-<div><h3>Lenín Moreno · 2017–2021</h3><p>Es el periodo en que más creció la deuda: la externa pública pasó de USD 26.897 a 45.388 millones, de 26% a 42% del PIB, entre el déficit heredado, el programa con el FMI y la pandemia. El gasto de capital cayó a 22% y el gasto corriente llegó a absorber el 88% de los ingresos.</p></div>
-<div><h3>Guillermo Lasso · 2021–2023</h3><p>Redujo el déficit (gastó 1,04 por cada dólar) y la deuda externa pública bajó de 42% a 40% del PIB, ayudada por el rebote de la economía. La inversión siguió cayendo: el gasto de capital fue 19% del total.</p></div>
-<div><h3>Daniel Noboa · 2023–2026</h3><p>La deuda externa pública subió a USD 53.445 millones, aunque se mantuvo en 40% del PIB. Los intereses ya son 6,5% del gasto, el doble que con Correa, y el gasto de capital es el más bajo de la serie, 16%. En 2026, hasta agosto, las cuentas van con superávit.</p></div>
-</div>
-<p class="txt2" style="margin-top:18px"><strong>En resumen:</strong> el Ecuador pasó de tener superávit con poca inversión (2000–2006), a tener déficit con mucha inversión (2007–2016), y después a déficit con poca inversión y más intereses (2017–2025). Esa última combinación es la más difícil de sostener, porque se acumula deuda sin aumentar la capacidad de la economía para pagarla.</p>
-<p class="note">Deuda externa pública: saldo mensual del BCE, disponible desde enero de 2008; no incluye la deuda interna. Gasto de capital: erogación no permanente del SPNF (inversión en activos no financieros, transferencias y otros gastos de capital). Gasto corriente = gasto total − gasto de capital.</p>
 </section>
 
 <section class="blk">
@@ -148,6 +119,21 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 <a class="cta" href="../">Ver el tablero completo mes a mes →</a>
 </section>
 
+<div class="art" style="padding-top:0"><div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
+</div>
 <section class="coment" id="comentarios">
 <p class="cat">COMENTARIOS</p>
 <h2>¿Qué opinas?</h2>
@@ -167,6 +153,7 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 <div class="cols">
 <div><b>EL CENTRO DEL MUNDO</b><p>Revista para curiosos.</p></div>
 <div><strong>Sobre la revista</strong><p>Revista con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
+<div><strong>¿Quieres publicar?</strong><p>Si escribes sobre economía del Ecuador con datos, envíanos tu propuesta de artículo y la revisamos para publicarla. <a href="https://github.com/fredyaldairo-commits/finanzas-publicas-ecuador/issues/new?title=Propuesta%20de%20publicaci%C3%B3n&labels=propuesta" target="_blank" rel="noopener" style="color:inherit;font-weight:700">Enviar propuesta</a></p></div>
 <div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
 </div></div></footer>
 

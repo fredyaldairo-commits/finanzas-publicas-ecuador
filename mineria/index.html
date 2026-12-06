@@ -7,7 +7,7 @@
 <meta name="description" content="Análisis interactivo de la minería en Ecuador: exportaciones 2016-2030, ranking de provincias y destinos. Por Freddy Ortega.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../revista/estilo.css?v=6">
+<link rel="stylesheet" href="../revista/estilo.css?v=12">
 <style>
 .art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
 .hero{margin:26px 0 0;background:var(--suave)}
@@ -44,27 +44,13 @@
 <div><b>EL CENTRO DEL MUNDO</b><span>Revista para curiosos</span></div></a>
 </div></header>
 <nav class="nav" aria-label="Secciones"><div class="wrap">
-<a href="../revista/">Portada</a><a href="../revista/#economia">Economía</a><a href="../revista/#mineria" class="on">Minería</a><a href="../revista/#finanzas-publicas">Finanzas públicas</a><a href="../revista/#comercio-exterior">Comercio exterior</a><a href="../revista/#datos">Datos</a>
+<a href="../revista/">Portada</a><a href="../revista/#economia">Economía</a><a href="../revista/#mineria" class="on">Minería</a><a href="../revista/#finanzas-publicas">Finanzas públicas</a><a href="../revista/#comercio-exterior">Comercio exterior</a><a href="../datos/">Datos</a>
 </div></nav>
 
 <article class="art">
 <p class="cat">ECONOMÍA · MINERÍA</p>
 <h1 class="tit">¿La minería, futuro económico del Ecuador?</h1>
 <p class="meta">5 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
-<div class="share" aria-label="Compartir">
-<span>Compartir:</span>
-<button type="button" data-sh="native">Compartir</button>
-<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
-<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
-<a data-sh="x" target="_blank" rel="noopener">X</a>
-<button type="button" data-sh="copy">Copiar enlace</button>
-<span class="ok" aria-live="polite"></span>
-</div>
-<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
-document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
-q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
-const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
-q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
 <figure class="hero" style="margin-left:0;margin-right:0">
 <img src="../revista/img/mineria.jpg" alt="Mineros con casco y mascarilla extraen mineral en una galería subterránea" width="1000" height="669">
 <figcaption>Mineros en una galería subterránea. La minería metálica es hoy el tercer rubro de exportación del Ecuador.</figcaption></figure>
@@ -125,6 +111,21 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 <a class="volver" href="../revista/">← Volver a la portada</a>
 </div>
 
+<div class="art" style="padding-top:0"><div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
+</div>
 <section class="coment" id="comentarios">
 <p class="cat">COMENTARIOS</p>
 <h2>¿Qué opinas?</h2>
@@ -137,6 +138,7 @@ q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Pro
 <div class="cols">
 <div><b>EL CENTRO DEL MUNDO</b><p>Revista para curiosos.</p></div>
 <div><strong>Sobre la revista</strong><p>Revista con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
+<div><strong>¿Quieres publicar?</strong><p>Si escribes sobre economía del Ecuador con datos, envíanos tu propuesta de artículo y la revisamos para publicarla. <a href="https://github.com/fredyaldairo-commits/finanzas-publicas-ecuador/issues/new?title=Propuesta%20de%20publicaci%C3%B3n&labels=propuesta" target="_blank" rel="noopener" style="color:inherit;font-weight:700">Enviar propuesta</a></p></div>
 <div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
 </div></div></footer>
 
