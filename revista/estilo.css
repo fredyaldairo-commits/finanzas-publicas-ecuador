@@ -38,4 +38,9 @@ button.on{border-color:var(--ink);background:var(--ink);color:#fff}
 .pie{background:var(--grad);color:var(--ink);margin-top:40px;border-top:1px solid #d5dc7a}
 .pie .wrap{padding-top:28px;padding-bottom:28px;font:400 14px/1.6 "Inter",system-ui,sans-serif}
 .pie b{font:700 20px "Oswald",sans-serif;letter-spacing:.5px}
+
+.pie .lema{font:700 clamp(20px,3vw,26px)/1.2 "Oswald",sans-serif;text-transform:uppercase;margin:0 0 10px}
+.pie .cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:20px;margin-top:14px}
+.pie .cols p{margin:4px 0 0}
+.pie .tag{display:inline-block;border:1.5px solid var(--ink);border-radius:4px;padding:2px 8px;font:700 12px "Inter",sans-serif;letter-spacing:.4px;margin-bottom:12px}
 @media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
