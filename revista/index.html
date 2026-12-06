@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Freddy Ortega · Revista</title>
+<meta name="description" content="Revista de economía y datos del Ecuador, por Freddy Ortega.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="estilo.css">
+<style>
+.lista{padding-top:32px}
+.card{display:grid;grid-template-columns:minmax(0,1.15fr) minmax(0,1fr);background:#fff;border:1px solid var(--line);margin-bottom:28px;text-decoration:none}
+.card .img{background:var(--suave);min-height:260px;display:grid}
+.card .img svg{width:100%;height:100%}
+.card .txt{padding:26px 26px 30px}
+.card .tit{font-size:clamp(28px,4.2vw,42px)}
+.card p.res{margin:14px 0 18px;color:#33404c}
+.leer{font:600 15px "Inter",sans-serif;color:var(--cobre)}
+.card:hover .tit{color:var(--azul2)}
+@media(max-width:760px){.card{grid-template-columns:minmax(0,1fr)}.card .img{min-height:200px}}
+.vacio{border:1px dashed var(--line);padding:28px;text-align:center;color:var(--mut);font:400 15px/1.5 "Inter",sans-serif}
+.secc h2{margin-top:8px}
+</style>
+</head>
+<body>
+<header class="mast"><div class="wrap">
+<a class="logo" href="./" aria-label="Freddy Ortega, portada">
+<svg viewBox="0 0 60 60" aria-hidden="true"><rect width="60" height="60" rx="8" fill="#0d3b4f"/><path d="M8 44 L22 22 L30 32 L38 18 L52 44 Z" fill="#14566f"/><path d="M22 22 L30 32 L38 18" fill="none" stroke="#c2571a" stroke-width="3.5" stroke-linejoin="round"/><circle cx="44" cy="14" r="4" fill="#d39a12"/></svg>
+<div><b>FREDDY ORTEGA</b><span>Economía y datos del Ecuador</span></div></a>
+</div></header>
+<nav class="nav" aria-label="Secciones"><div class="wrap" id="nav"></div></nav>
+
+<main class="wrap lista">
+<p class="cat" id="ttl">ÚLTIMAS PUBLICACIONES</p>
+<div id="arts"></div>
+</main>
+
+<footer class="pie"><div class="wrap"><b>FREDDY ORTEGA</b><br>Revista de economía y datos del Ecuador. Análisis con datos públicos del BCE, INEC, SRI y la Superintendencia de Compañías.</div></footer>
+
+<script src="articulos.js"></script>
+<script>
+{
+const SECC=['Portada','Economía','Minería','Finanzas públicas','Comercio exterior','Datos'];
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const slug=s=>s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^a-z0-9]+/g,'-');
+const IMG={mina:`<svg viewBox="0 0 400 260" preserveAspectRatio="xMidYMid slice" aria-hidden="true"><rect width="400" height="260" fill="#dfeaf0"/><circle cx="320" cy="62" r="26" fill="#d39a12"/><path d="M0 190 L70 110 L120 150 L190 70 L260 140 L300 105 L400 175 L400 260 L0 260Z" fill="#14566f"/><path d="M0 215 L90 160 L160 190 L240 150 L330 195 L400 180 L400 260 L0 260Z" fill="#0d3b4f"/><path d="M60 230 L120 195 L170 212 L230 178 L290 205" fill="none" stroke="#c2571a" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"/><g transform="translate(300,222)"><path d="M-22 0 L22 0 L14 12 L-14 12Z" fill="#fff"/><path d="M0 -2 L0 -26 L16 -4Z" fill="#d39a12"/></g></svg>`};
+function render(){const cur=decodeURIComponent(location.hash.slice(1))||'portada';
+document.getElementById('nav').innerHTML=SECC.map(s=>`<a href="#${slug(s)}" class="${slug(s)===cur?'on':''}">${s}</a>`).join('');
+const sec=SECC.find(s=>slug(s)===cur)||'Portada';
+const list=(window.ARTICULOS||[]).filter(a=>sec==='Portada'||a.secciones.includes(sec));
+document.getElementById('ttl').textContent=sec==='Portada'?'ÚLTIMAS PUBLICACIONES':sec.toUpperCase();
+document.getElementById('arts').innerHTML=list.length?list.map(a=>`<a class="card" href="${esc(a.url)}"><div class="img">${IMG[a.portada]||IMG.mina}</div><div class="txt"><p class="cat">${a.secciones.map(esc).join(' · ').toUpperCase()}</p><h3 class="tit">${esc(a.titulo)}</h3><p class="meta">${esc(a.fecha)} / Por <b>${esc(a.autor)}</b></p><p class="res">${esc(a.resumen)}</p><span class="leer">Leer el análisis →</span></div></a>`).join(''):`<div class="vacio">Pronto habrá publicaciones en ${esc(sec)}.</div>`;}
+addEventListener('hashchange',render);render();
+}
+</script>
+</body>
+</html>
