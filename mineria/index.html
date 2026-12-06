@@ -34,6 +34,7 @@
 .fuentes{max-width:1100px;margin:40px auto 0;padding:0 max(4vw,16px)}
 .coment{max-width:860px;margin:40px auto 0;padding:28px max(4vw,16px) 0;border-top:1px solid var(--line)}
 .volver{display:inline-block;margin-top:14px;font:600 15px "Inter",sans-serif;color:var(--cobre);text-decoration:none}
+.share{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin:18px 0 0;font:500 14px "Inter",sans-serif}.share>span:first-child{color:var(--mut)}.share a,.share button{display:inline-flex;align-items:center;min-height:40px;padding:0 14px;border-radius:20px;border:1px solid var(--line);background:#fff;color:var(--ink);text-decoration:none;font:600 13px "Inter",sans-serif;cursor:pointer}.share a:hover,.share button:hover{border-color:var(--ink)}.share .ok{color:#3f4c0a;font-size:13px}
 </style>
 </head>
 <body>
@@ -50,6 +51,20 @@
 <p class="cat">ECONOMÍA · MINERÍA</p>
 <h1 class="tit">¿La minería, futuro económico del Ecuador?</h1>
 <p class="meta">5 de diciembre de 2026 / Por <b>Freddy Ortega</b></p>
+<div class="share" aria-label="Compartir">
+<span>Compartir:</span>
+<button type="button" data-sh="native">Compartir</button>
+<a data-sh="wa" target="_blank" rel="noopener">WhatsApp</a>
+<a data-sh="fb" target="_blank" rel="noopener">Facebook</a>
+<a data-sh="x" target="_blank" rel="noopener">X</a>
+<button type="button" data-sh="copy">Copiar enlace</button>
+<span class="ok" aria-live="polite"></span>
+</div>
+<script>{const u=location.href.split('#')[0],t=document.title.split(' · ')[0];const e=encodeURIComponent;
+document.querySelectorAll('.share').forEach(b=>{const q=s=>b.querySelector('[data-sh="'+s+'"]');
+q('wa').href='https://wa.me/?text='+e(t+' '+u);q('fb').href='https://www.facebook.com/sharer/sharer.php?u='+e(u);q('x').href='https://twitter.com/intent/tweet?text='+e(t)+'&url='+e(u);
+const n=q('native');if(!navigator.share)n.remove();else n.onclick=()=>navigator.share({title:t,url:u}).catch(()=>{});
+q('copy').onclick=()=>{(navigator.clipboard?navigator.clipboard.writeText(u):Promise.reject()).then(()=>{b.querySelector('.ok').textContent='Enlace copiado';}).catch(()=>{b.querySelector('.ok').textContent=u;});};});}</script>
 <figure class="hero" style="margin-left:0;margin-right:0">
 <img src="../revista/img/mineria.jpg" alt="Mineros con casco y mascarilla extraen mineral en una galería subterránea" width="1000" height="669">
 <figcaption>Mineros en una galería subterránea. La minería metálica es hoy el tercer rubro de exportación del Ecuador.</figcaption></figure>

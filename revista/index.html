@@ -7,7 +7,7 @@
 <meta name="description" content="El Centro del Mundo: revista de economía y datos del Ecuador, por Freddy Ortega.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="estilo.css?v=9">
+<link rel="stylesheet" href="estilo.css?v=10">
 <style>
 .hero-p{position:relative;max-width:1100px;margin:24px auto 0;padding:0 max(4vw,16px)}.hero-p img{display:block;width:100%;height:clamp(220px,38vw,430px);object-fit:cover;border-radius:4px}.hero-p p{margin:10px 0 0;font:400 16px/1.55 "Inter",sans-serif;color:var(--mut);max-width:70ch}
 .lista{padding-top:32px}
@@ -26,8 +26,9 @@
 </head>
 <body>
 <style>
-.cine{position:relative;height:calc(100vh + 2800px);background:#fff}
-.cine .stage{position:sticky;top:0;height:100vh;overflow:hidden;display:flex;align-items:center;justify-content:center;perspective:1500px}
+.cine{position:fixed;inset:0;z-index:100;background:#fff;transition:opacity .6s}
+.cine.fuera{opacity:0;pointer-events:none}
+.cine .stage{position:absolute;inset:0;height:100%;overflow:hidden;display:flex;align-items:center;justify-content:center;perspective:1500px}
 .cine .grid{position:absolute;inset:0;background-size:56px 56px;background-image:linear-gradient(to right,rgba(27,32,22,.06) 1px,transparent 1px),linear-gradient(to bottom,rgba(27,32,22,.06) 1px,transparent 1px);-webkit-mask-image:radial-gradient(ellipse at center,#000 0%,transparent 70%);mask-image:radial-gradient(ellipse at center,#000 0%,transparent 70%)}
 .cine .glow{position:absolute;inset:auto -10% -40% -10%;height:70%;background:radial-gradient(ellipse at center,rgba(199,212,13,.35),transparent 65%);pointer-events:none}
 .cine .htext{position:absolute;z-index:2;text-align:center;padding:0 16px}
@@ -35,6 +36,8 @@
 .cine .t1{color:#3f4c0a}
 .cine .t2{color:#1b2016;background:linear-gradient(transparent 60%,#e2e98f 60%);display:inline-block;padding:0 8px}
 .cine .kick{font:600 13px "Inter",sans-serif;letter-spacing:2px;color:#6f7c00;margin:0 0 18px}
+.cine .ctrl{position:absolute;z-index:10;right:16px;bottom:16px;display:flex;gap:8px}.cine .ctrl button{min-height:40px;padding:0 14px;border-radius:20px;border:1px solid rgba(27,32,22,.25);background:rgba(255,255,255,.85);color:#1b2016;font:600 13px "Inter",sans-serif;cursor:pointer}
+.cine .tap{position:absolute;z-index:10;left:50%;top:14px;white-space:nowrap;transform:translateX(-50%);font:500 12px "Inter",sans-serif;color:#5a6152;background:rgba(255,255,255,.85);padding:6px 12px;border-radius:14px;display:none}
 .cine .hint{margin-top:26px;font:500 14px "Inter",sans-serif;color:#5a6152}
 .cine .hint i{display:block;width:2px;height:34px;margin:10px auto 0;background:linear-gradient(#1b2016,transparent)}
 .cine .cta{position:absolute;inset:0;z-index:2;display:flex;flex-direction:column;align-items:center;justify-content:flex-start;text-align:center;padding:clamp(70px,13vh,140px) 20px 0;visibility:hidden}
@@ -76,9 +79,6 @@
 .cine .badge .ic{width:30px;height:30px;border-radius:9px;display:grid;place-items:center;background:rgba(199,212,13,.25);border:1px solid rgba(199,212,13,.5);font:800 14px "Oswald",sans-serif;color:#e2e98f}
 .cine .bd1{top:56px;left:-70px}.cine .bd2{bottom:70px;right:-70px}
 @media(max-width:700px){.cine .bd1{left:-30px}.cine .bd2{right:-30px}}
-.cine.static{height:auto}.cine.static .stage{position:relative;height:auto;flex-direction:column;padding:60px 0;gap:30px}
-.cine.static .htext,.cine.static .cta,.cine.static .cardwrap{position:relative;visibility:visible}
-.cine.static .ccard{visibility:visible;height:auto;min-height:80vh}.cine.static .cta{padding-top:0}
 </style>
 <section class="cine" id="intro" aria-label="Presentación de la revista">
 <div class="stage">
@@ -87,13 +87,14 @@
 <p class="kick">EL CENTRO DEL MUNDO · REVISTA PARA CURIOSOS</p>
 <h1 class="t1">Dile sí a los datos,</h1>
 <h1 class="t2">no al relato.</h1>
-<p class="hint">Desliza para entrar<i></i></p>
+
 </div>
 <div class="cta">
 <h2>Revista para curiosos</h2>
 <p>La economía del Ecuador contada con datos públicos, gráficos y mapas. Sin opiniones disfrazadas de cifras.</p>
 <div class="btns"><a class="b1" id="ultima" href="#arts">Leer la última publicación →</a><a class="b2" href="#ttl">Ver todas las publicaciones</a></div>
 </div>
+<div class="ctrl"><button type="button" id="isnd" aria-pressed="false" style="background:#dbe364;border-color:#a9b50a">Activar sonido</button><button type="button" id="iskip">Saltar intro</button></div><p class="tap" id="itap">Toca la pantalla para escuchar</p>
 <div class="cardwrap"><div class="ccard" id="ccard">
 <div class="inner">
 <div class="brand">El Centro<br>del Mundo</div>
@@ -101,7 +102,7 @@
 <div class="notch"></div>
 <div class="scr">
 <div class="sbar pw"><b>EL CENTRO DEL MUNDO</b><small>Revista para curiosos</small></div>
-<div class="tile pw"><img src="img/balanza.svg" alt=""><div><em>FINANZAS PÚBLICAS</em><strong>¿Ganamos más o gastamos más?</strong></div></div>
+<div class="tile pw"><img src="img/balanza.jpg" alt=""><div><em>FINANZAS PÚBLICAS</em><strong>¿Ganamos más o gastamos más?</strong></div></div>
 <div class="tile pw"><img src="img/mineria.jpg" alt=""><div><em>MINERÍA</em><strong>¿La minería, futuro económico?</strong></div></div>
 <div class="ring pw"><span class="cnt" id="cnt">0</span><svg viewBox="0 0 48 48" aria-hidden="true"><circle cx="24" cy="24" r="19" fill="none" stroke="#e6e9d8" stroke-width="4.5"/><circle class="pr" cx="24" cy="24" r="19" fill="none" stroke="#9aa600" stroke-width="4.5"/></svg><div><b>años de datos</b><small>Cuentas nacionales 1965–2024</small></div></div>
 </div>
@@ -118,42 +119,72 @@
 <script>
 {
 const sec=document.getElementById('intro');
+let seen=false;try{seen=localStorage.getItem('ecm_intro_v1')==='1';}catch(e){}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
 addEventListener('DOMContentLoaded',()=>{const f=(window.ARTICULOS||[])[0];if(f)document.getElementById('ultima').href=f.url;});
-if(!window.gsap||!window.ScrollTrigger||still){sec.classList.add('static');document.getElementById('cnt').textContent='60';}
+const close=()=>{if(!sec.isConnected)return;sec.classList.add('fuera');document.documentElement.style.overflow='';try{tl&&tl.kill();}catch(e){}
+try{if(AC){master.gain.setTargetAtTime(0,AC.currentTime,.25);setTimeout(()=>AC.close(),1200);}}catch(e){}setTimeout(()=>sec.remove(),700);};
+let tl=null,AC=null,master=null,padOn=false;
+if(seen||still||!window.gsap){sec.remove();}
 else{
-gsap.registerPlugin(ScrollTrigger);
+try{localStorage.setItem('ecm_intro_v1','1');}catch(e){}
+document.documentElement.style.overflow='hidden';
+/* sonido sintetizado: sin archivos externos */
+const A=window.AudioContext||window.webkitAudioContext;
+if(A){AC=new A();master=AC.createGain();master.gain.value=.55;master.connect(AC.destination);}
+const tone=(f,t0,d,type='sine',g=.18)=>{if(!AC||AC.state!=='running')return;const o=AC.createOscillator(),v=AC.createGain();o.type=type;o.frequency.value=f;const t=AC.currentTime+(t0||0);v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(g,t+.02);v.gain.exponentialRampToValueAtTime(.0001,t+d);o.connect(v);v.connect(master);o.start(t);o.stop(t+d+.05);};
+const chime=(fs)=>fs.forEach((f,i)=>{tone(f,i*.09,1.6,'triangle',.12);tone(f*2,i*.09,.9,'sine',.04);});
+const whoosh=(d=1)=>{if(!AC||AC.state!=='running')return;const n=AC.createBuffer(1,AC.sampleRate*d,AC.sampleRate),c=n.getChannelData(0);for(let i=0;i<c.length;i++)c[i]=Math.random()*2-1;
+const s=AC.createBufferSource();s.buffer=n;const f=AC.createBiquadFilter();f.type='bandpass';f.Q.value=1.2;const t=AC.currentTime;f.frequency.setValueAtTime(300,t);f.frequency.exponentialRampToValueAtTime(3500,t+d*.8);
+const v=AC.createGain();v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(.22,t+d*.4);v.gain.exponentialRampToValueAtTime(.0001,t+d);s.connect(f);f.connect(v);v.connect(master);s.start(t);};
+const pad=()=>{if(padOn||!AC||AC.state!=='running')return;padOn=true;const t=AC.currentTime,lp=AC.createBiquadFilter();lp.type='lowpass';lp.frequency.value=900;const v=AC.createGain();v.gain.setValueAtTime(0,t);v.gain.linearRampToValueAtTime(.09,t+1.5);v.gain.setValueAtTime(.09,t+9);v.gain.linearRampToValueAtTime(0,t+12);lp.connect(v);v.connect(master);
+[110,164.81,220,277.18].forEach((f,i)=>{const o=AC.createOscillator();o.type=i%2?'triangle':'sine';o.frequency.value=f;o.detune.value=(i-1.5)*6;o.connect(lp);o.start(t);o.stop(t+12.5);});};
+const btn=document.getElementById('isnd'),tap=document.getElementById('itap');
+const setBtn=()=>{const on=AC&&AC.state==='running';btn.textContent=on?'Silenciar':'Activar sonido';btn.setAttribute('aria-pressed',on);tap.style.display=on||!AC?'none':'block';};
+const unlock=()=>{if(!AC)return;AC.resume().then(()=>{pad();setBtn();});};
+if(AC){AC.resume().then(()=>{pad();setBtn();}).catch(()=>{});setTimeout(setBtn,300);}else btn.remove();
+sec.addEventListener('pointerdown',e=>{if(e.target.closest('#iskip,a'))return;if(e.target===btn&&AC&&AC.state==='running'){AC.suspend().then(setBtn);return;}unlock();});
+addEventListener('keydown',unlock,{once:true});
+document.getElementById('iskip').onclick=close;
+sec.querySelectorAll('.cta a').forEach(a=>a.addEventListener('click',close));
 const card=document.getElementById('ccard'),phone=document.getElementById('phone');
-addEventListener('mousemove',e=>{const r=card.getBoundingClientRect();card.style.setProperty('--mx',(e.clientX-r.left)+'px');card.style.setProperty('--my',(e.clientY-r.top)+'px');
-if(scrollY<innerHeight*2)gsap.to(phone,{rotationY:(e.clientX/innerWidth-.5)*20,rotationX:-(e.clientY/innerHeight-.5)*20,duration:1.2,ease:'power3.out'});});
 const mob=innerWidth<768;
 gsap.set('.t1',{autoAlpha:0,y:60,scale:.85,filter:'blur(18px)'});
 gsap.set('.t2',{autoAlpha:1,clipPath:'inset(-30% 100% -30% -10%)'});
 gsap.set(card,{y:innerHeight+200,autoAlpha:1,width:mob?'92vw':'85vw',height:mob?'88vh':'85vh',borderRadius:mob?28:40});
 gsap.set(['.ltxt','.brand','.ph-area','.badge','.pw'],{autoAlpha:0});
 gsap.set('.cta',{autoAlpha:0,scale:.85,filter:'blur(24px)'});
-gsap.timeline({delay:.2}).to('.t1',{duration:1.6,autoAlpha:1,y:0,scale:1,filter:'blur(0px)',ease:'expo.out'}).to('.t2',{duration:1.3,clipPath:'inset(-30% -10% -30% -10%)',ease:'power4.inOut'},'-=1').set('.t2',{clearProps:'clipPath'});
 const counter={v:0};
-const tl=gsap.timeline({scrollTrigger:{trigger:sec,start:'top top',end:'bottom bottom',scrub:1,invalidateOnRefresh:true}});
-tl.to(['.htext','.grid'],{scale:1.12,filter:'blur(16px)',opacity:.15,ease:'power2.inOut',duration:2},0)
-.to(card,{y:0,ease:'power3.inOut',duration:2},0)
-.to({}, {duration:.4})
-.to(card,{width:'100vw',height:'100vh',borderRadius:0,ease:'power3.inOut',duration:1.5})
-.fromTo('.ph-area',{y:300,z:-500,rotationX:50,rotationY:-30,autoAlpha:0,scale:.6},{y:0,z:0,rotationX:0,rotationY:0,autoAlpha:1,scale:1,ease:'expo.out',duration:2.4},'-=.8')
-.to('.pw',{autoAlpha:1,stagger:.15,duration:1.2,ease:'back.out(1.2)'},'-=1.4')
-.to('.pr',{strokeDashoffset:12,duration:2,ease:'power3.inOut'},'-=1.1')
-.to(counter,{v:60,duration:2,ease:'expo.out',onUpdate:()=>document.getElementById('cnt').textContent=Math.round(counter.v)},'<')
-.fromTo('.badge',{y:80,autoAlpha:0,scale:.7,rotationZ:-8},{y:0,autoAlpha:1,scale:1,rotationZ:0,ease:'back.out(1.5)',duration:1.4,stagger:.2},'-=1.8')
-.fromTo('.ltxt',{x:-50,autoAlpha:0},{x:0,autoAlpha:1,duration:1.4,ease:'power4.out'},'-=1.4')
-.fromTo('.brand',{x:50,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:1.4,ease:'expo.out'},'<')
-.to({}, {duration:2.2})
+tl=gsap.timeline({delay:.3,onComplete:close});
+tl.call(()=>chime([523.25,659.25]))
+.to('.t1',{duration:1.4,autoAlpha:1,y:0,scale:1,filter:'blur(0px)',ease:'expo.out'})
+.call(()=>chime([783.99]),null,'-=.6')
+.to('.t2',{duration:1.1,clipPath:'inset(-30% -10% -30% -10%)',ease:'power4.inOut'},'-=.8')
+.to({}, {duration:.9})
+.call(()=>whoosh(1.3))
+.to(['.htext','.grid'],{scale:1.12,filter:'blur(16px)',opacity:.15,ease:'power2.inOut',duration:1.4},'rise')
+.to(card,{y:0,ease:'power3.inOut',duration:1.4},'rise')
+.call(()=>whoosh(.9))
+.to(card,{width:'100vw',height:'100vh',borderRadius:0,ease:'power3.inOut',duration:1})
+.fromTo('.ph-area',{y:300,z:-500,rotationX:50,rotationY:-30,autoAlpha:0,scale:.6},{y:0,z:0,rotationX:0,rotationY:0,autoAlpha:1,scale:1,ease:'expo.out',duration:1.6},'-=.5')
+.call(()=>chime([523.25,659.25,783.99]),null,'-=1.1')
+.to('.pw',{autoAlpha:1,stagger:.12,duration:.8,ease:'back.out(1.2)'},'-=1')
+.to('.pr',{strokeDashoffset:12,duration:1.5,ease:'power3.inOut'},'-=.6')
+.to(counter,{v:60,duration:1.5,ease:'expo.out',onUpdate:()=>{const v=Math.round(counter.v);const el=document.getElementById('cnt');if(el.textContent!=String(v)){el.textContent=v;if(v%10===0)tone(1046.5,0,.08,'square',.025);}}},'<')
+.fromTo('.badge',{y:80,autoAlpha:0,scale:.7,rotationZ:-8},{y:0,autoAlpha:1,scale:1,rotationZ:0,ease:'back.out(1.5)',duration:1,stagger:.2},'-=1')
+.call(()=>chime([659.25,987.77]),null,'<')
+.fromTo('.ltxt',{x:-50,autoAlpha:0},{x:0,autoAlpha:1,duration:1,ease:'power4.out'},'-=.8')
+.fromTo('.brand',{x:50,autoAlpha:0,scale:.85},{x:0,autoAlpha:1,scale:1,duration:1,ease:'expo.out'},'<')
+.to({}, {duration:1.6})
+.call(()=>whoosh(1.1))
 .set('.htext',{autoAlpha:0}).set('.cta',{visibility:'visible'})
-.to(['.ph-area','.ltxt','.brand','.badge'],{scale:.9,y:-40,autoAlpha:0,ease:'power3.in',duration:1.1,stagger:.05},'outro')
-.to(card,{width:mob?'92vw':'70vw',height:mob?'50vh':'60vh',y:0,borderRadius:mob?20:28,ease:'expo.inOut',duration:1.6},'pull')
-.to('.cta',{autoAlpha:1,scale:1,filter:'blur(0px)',ease:'expo.inOut',duration:1.8},'pull+=1.3')
-.to(card,{y:()=>-innerHeight-300,ease:'power3.in',duration:1.4},'pull+=1.2')
-.to({}, {duration:.5});
-requestAnimationFrame(()=>ScrollTrigger.refresh());
+.to(['.ph-area','.ltxt','.brand','.badge'],{scale:.9,y:-40,autoAlpha:0,ease:'power3.in',duration:.8,stagger:.04},'outro')
+.to(card,{width:mob?'92vw':'70vw',height:mob?'50vh':'60vh',y:0,borderRadius:mob?20:28,ease:'expo.inOut',duration:1},'outro+=.3')
+.to(card,{y:()=>-innerHeight-300,ease:'power3.in',duration:.9},'outro+=1.1')
+.to('.cta',{autoAlpha:1,scale:1,filter:'blur(0px)',ease:'expo.out',duration:1},'outro+=1.4')
+.call(()=>chime([523.25,659.25,783.99,1046.5]),null,'outro+=1.5')
+.to({}, {duration:3});
+addEventListener('mousemove',e=>{if(!sec.isConnected)return;const r=card.getBoundingClientRect();card.style.setProperty('--mx',(e.clientX-r.left)+'px');card.style.setProperty('--my',(e.clientY-r.top)+'px');gsap.to(phone,{rotationY:(e.clientX/innerWidth-.5)*20,rotationX:-(e.clientY/innerHeight-.5)*20,duration:1.2,ease:'power3.out'});});
 }
 }
 </script>
@@ -174,12 +205,13 @@ requestAnimationFrame(()=>ScrollTrigger.refresh());
 <span class="tag">REVISTA NO OFICIAL</span>
 <p class="lema">Dile sí a los datos, no al relato</p>
 <div class="cols">
-<div><b>EL CENTRO DEL MUNDO</b><p>Revista para curiosos.</p></div>
+<div><b>EL CENTRO DEL MUNDO</b><p>Revista para curiosos.</p><p><a href="#" id="replay" style="color:inherit;font-weight:600">Ver la presentación otra vez</a></p></div>
 <div><strong>Sobre la revista</strong><p>Revista con fines académicos y de divulgación: comunicar la economía del Ecuador de forma clara y plasmar ideas con datos públicos, gráficos y mapas.</p></div>
 <div><strong>Aviso</strong><p>No es un medio oficial ni representa a ninguna institución. Las proyecciones son ejercicios propios y se indican como tales.</p></div>
 </div></div></footer>
 
-<script src="articulos.js?v=9"></script>
+<script src="articulos.js?v=10"></script>
+<script>document.getElementById('replay').onclick=e=>{e.preventDefault();try{localStorage.removeItem('ecm_intro_v1');}catch(_){}scrollTo(0,0);location.reload();};</script>
 <script>
 {
 const SECC=['Portada','Economía','Minería','Finanzas públicas','Comercio exterior','Datos'];
