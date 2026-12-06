@@ -7,7 +7,7 @@
 <meta name="description" content="Análisis interactivo de la minería en Ecuador: exportaciones 2016-2030, ranking de provincias y destinos. Por Freddy Ortega.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link href="https://fonts.googleapis.com/css2?family=Oswald:wght@500;700;800&family=Inter:wght@400;500;600;700&family=Source+Serif+4:wght@400;600&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="../revista/estilo.css?v=5">
+<link rel="stylesheet" href="../revista/estilo.css?v=6">
 <style>
 .art{max-width:860px;margin:0 auto;padding:34px max(4vw,16px) 0}
 .hero{margin:26px 0 0;background:var(--suave)}
@@ -54,13 +54,13 @@
 <img src="../revista/img/mineria.jpg" alt="Mineros con casco y mascarilla extraen mineral en una galería subterránea" width="1000" height="669">
 <figcaption>Mineros en una galería subterránea. La minería metálica es hoy el tercer rubro de exportación del Ecuador.</figcaption></figure>
 
-<p class="lede">La minería ya no es una promesa: en diez años las exportaciones mineras pasaron de USD 353 millones (2016) a USD 4.163 millones (2025), casi doce veces más, y entre enero y septiembre de 2026 suman USD 3.843 millones, un 33% más que un año antes. Pero el motor es estrecho: dos minas en Zamora Chinchipe, Fruta del Norte (Yantzaza) y Mirador (El Pangui), explican cerca del 75% de las ventas; sus operadoras, Aurelian y Ecuacorriente, ganaron juntas más de USD 1.000 millones en 2025 con márgenes cercanos al 30%, y China compra casi todo el concentrado de cobre (94,7% del volumen en el primer semestre de 2026). Además, el récord se explica más por los precios históricos del oro y el cobre que por nueva producción, y en las cuentas nacionales la rama de minas y canteras, que incluye al petróleo, aporta apenas cerca del 7% del PIB y llegó a contraerse en 2025. Por eso la respuesta es un sí condicionado: si entran en producción El Domo (Bolívar, prevista para 2027), Mirador Norte, Cangrejos (El Oro) y Loma Larga (Azuay), y se diversifican compradores hacia Japón, Corea del Sur, India y la Unión Europea, el sector podría acercarse a la meta oficial de USD 10.150 millones en 2036; si los proyectos siguen estancados o caen los precios, el país seguirá dependiendo de dos minas y de un solo cliente. La minería puede ser un pilar del futuro económico del Ecuador, no el único, y su aporte real dependerá de la seguridad jurídica, la gestión ambiental y de que esa riqueza llegue a provincias como Zamora Chinchipe, El Oro y Azuay.</p>
+<p class="lede">La minería ya no es una promesa: en diez años las exportaciones mineras pasaron de USD 353 millones (2016) a USD 4.163 millones (2025), casi doce veces más, y entre enero y septiembre de 2026 suman USD 3.843 millones, un 33% más que un año antes. Pero el motor es estrecho: dos minas en Zamora Chinchipe, Fruta del Norte (Yantzaza) y Mirador (El Pangui), explican cerca del 75% de las ventas; sus operadoras, Aurelian y Ecuacorriente, ganaron juntas más de USD 1.000 millones en 2025 con márgenes cercanos al 30%, y China compró el 46,9% del valor exportado en 2025, además de casi todo el concentrado de cobre. En las cuentas nacionales del Banco Central, el PIB minero (minerales metálicos y no metálicos, sin petróleo) pasó de USD 360 millones en 2019, apenas el 0,33% del PIB, a USD 2.065 millones en 2023, su máximo histórico con el 1,71%; pero en 2024 cayó 15,9% en términos reales por los apagones que frenaron a Mirador, y el récord de 2025 se explica más por los precios del oro y el cobre que por nueva producción. Por eso la respuesta es un sí condicionado: si entran en producción El Domo (Bolívar, prevista para 2027), Mirador Norte, Cangrejos (El Oro) y Loma Larga (Azuay), y se diversifican compradores hacia Japón, Corea del Sur, India y la Unión Europea, el sector podría acercarse a la meta oficial de USD 10.150 millones en 2036; si los proyectos siguen estancados o caen los precios, el país seguirá dependiendo de dos minas y de un solo cliente. La minería puede ser un pilar del futuro económico del Ecuador, no el único, y su aporte real dependerá de la seguridad jurídica, la gestión ambiental y de que esa riqueza llegue a provincias como Zamora Chinchipe, El Oro y Azuay.</p>
 
 <div class="kpis">
 <div><b>$4.163M</b><small>Exportaciones mineras 2025 (récord)</small></div>
 <div><b>+33,4%</b><small>Ene–sep 2026 vs. 2025</small></div>
-<div><b>≈75%</b><small>Peso de las dos minas industriales</small></div>
-<div><b>94,7%</b><small>Cobre que va a China (1S 2026, volumen)</small></div>
+<div><b>1,71%</b><small>PIB minero / PIB total 2023 (máximo histórico)</small></div>
+<div><b>46,9%</b><small>Exportaciones mineras que compró China en 2025</small></div>
 </div>
 </article>
 
@@ -71,6 +71,15 @@
 <div class="row"><button data-s="base" class="on">Base</button><button data-s="opt">Optimista</button><button data-s="pes">Pesimista</button></div>
 <div class="fig"><canvas id="c" role="img" aria-label="Exportaciones mineras de Ecuador 2016 a 2025 y escenarios a 2030"></canvas></div>
 <p class="note">2016–2025: Banco Central del Ecuador y Ministerio de Energía y Minas. 2026e: meta de la Cámara de Minería. 2027–2030: escenarios de elaboración propia, no oficiales (base 7,3% anual, la ruta hacia la meta de 2036; optimista con nuevas minas; pesimista con caída de precios).</p>
+</section>
+
+<section class="blk">
+<p class="cat">CUENTAS NACIONALES</p>
+<h2>El PIB minero se quintuplicó en cinco años</h2>
+<p class="sub">Valor agregado bruto de la extracción de minerales metálicos y no metálicos (sin petróleo), 1965–2024. Cambia la vista para ver el peso en el PIB o el crecimiento real.</p>
+<div class="row"><button data-v="usd" class="on">Millones USD</button><button data-v="sh">% del PIB</button><button data-v="gr">Crecimiento real</button></div>
+<div class="fig"><canvas id="c2" role="img" aria-label="PIB minero de Ecuador 1965 a 2024"></canvas></div>
+<p class="note">Fuente: Banco Central del Ecuador, series retropoladas de cuentas nacionales 1965–2024 (2024 provisional), industria 07 «Extracción de minerales metálicos y no metálicos; y actividades de apoyo a las minas y canteras». Crecimiento real con índices encadenados, 2018 = 100.</p>
 </section>
 
 <section class="blk gris"><div class="in">
@@ -87,15 +96,16 @@
 <section class="blk">
 <p class="cat">COMERCIO EXTERIOR</p>
 <h2>Quién compra el oro y el cobre ecuatoriano</h2>
-<p class="sub">Rutas ilustrativas desde Puerto Bolívar (Machala). El oro doré suele viajar por avión; el barco representa la ruta comercial.</p>
-<div class="row"><button id="mh" class="on">Compran hoy</button><button id="mf">Podrían comprar</button></div>
+<p class="sub">Exportaciones mineras por país de destino según el Banco Central. Elige el año: el color muestra cuánto compra cada país y los barcos salen de Puerto Bolívar (Machala) hacia los seis mayores compradores.</p>
+<div class="row"><button id="mh" class="on">Compran hoy</button><button id="mf">Podrían comprar más</button></div>
+<div class="yr" id="wyr"><label for="wy">Año</label><input id="wy" type="range" min="2013" max="2026" step="1" value="2025"><span id="wyo">2025</span></div>
 <div class="two"><div><div id="w"></div><div class="lg" id="lg2"></div></div>
 <div><div class="info" id="info2">Toca un país o un destino de la lista.</div><ul class="rk" id="dl"></ul>
-<p class="note">Mercados potenciales: análisis propio, no datos oficiales.</p></div></div>
+<p class="note">Fuente: BCE, exportaciones por producto principal y país (millones USD FOB). 2026: enero a septiembre. Rutas ilustrativas; el oro doré suele viajar por avión. «Podrían comprar más» es análisis propio.</p></div></div>
 </section>
 
 <div class="fuentes note">
-<p><b>Fuentes:</b> Banco Central del Ecuador; Ministerio de Energía y Minas (serie de exportaciones mineras 2010–2022); Superintendencia de Compañías (ranking empresarial 2025); Cámara de Minería del Ecuador; USGS; Primicias, El Comercio, Expreso, El Universo, Ekos e Infobae (2025–2026).</p>
+<p><b>Fuentes:</b> Banco Central del Ecuador (cuentas nacionales retropoladas 1965–2024; exportaciones por producto principal y país 2013–2026); Ministerio de Energía y Minas (serie de exportaciones mineras 2010–2022); Superintendencia de Compañías (ranking empresarial 2025); Cámara de Minería del Ecuador; USGS; Primicias, El Comercio, Expreso, El Universo, Ekos e Infobae (2025–2026).</p>
 <p>Elaboración: Freddy Ortega, con datos públicos.</p>
 <a class="volver" href="../revista/">← Volver a la portada</a>
 </div>
@@ -123,7 +133,7 @@
 const AZ='#2f3a12',CU='#9aa600',AU='#c7d40d',TX='#5b6672',GR='#e3e7ec';
 const yrs=[];for(let y=2016;y<=2030;y++)yrs.push(y);
 const hist={2016:353,2017:273,2018:282,2019:326,2020:1051,2021:2092,2022:2775,2023:3324,2024:3075,2025:4163,2026:5000};
-const sc=s=>{const g={base:[.073,.073],opt:[.15,.12],pes:[-.15,.02]}[s];const o={...hist};let v=5000;for(let i=0;i<4;i++){v*=1+(i===0?g[0]:g[1]);o[2027+i]=Math.round(v);}return o;};
+const sc=s=>{const g={base:[.073,.073],opt:[.15,.12],pes:[-.15,.02]}[s];const o={...hist};let v=6000;for(let i=0;i<4;i++){v*=1+(i===0?g[0]:g[1]);o[2027+i]=Math.round(v);}return o;};
 let S='base',Y=2025,ch;
 function chart(){const d=sc(S);const h=yrs.map(y=>y<=2025?d[y]:null),p=yrs.map(y=>y>=2025?d[y]:null),r=yrs.map(y=>y===Y?7:3);
 if(ch){ch.data.datasets[0].data=h;ch.data.datasets[1].data=p;ch.data.datasets[0].pointRadius=r;ch.data.datasets[1].pointRadius=r;ch.update('none');return;}
@@ -156,49 +166,69 @@ function paint(){if(mp)mp.attr('fill',x=>ramp[lvl(x.properties.name,Y,S)]);docum
 document.getElementById('yr').oninput=e=>{Y=+e.target.value;paint();chart();};
 let tm;document.getElementById('play').onclick=()=>{clearInterval(tm);Y=2016;tm=setInterval(()=>{document.getElementById('yr').value=Y;paint();chart();if(++Y>2030)clearInterval(tm);},700);};
 
-const PB=[-80.0,-3.26],PP=[-79.5,8.8],PA=[-79.9,9.6],GI=[-6,36],SI=[15,36.5],SU=[32.4,31.2],RS=[38,20],BA=[43.4,12.5];
-const D={'China':{t:'hoy',lv:3,m:'Cobre y oro',d:'Primer destino: 94,7% del volumen de concentrado de cobre y 53,9% del concentrado de oro en el primer semestre de 2026.',r:[PB,[-150,10],[121.5,31.2]]},
-'Switzerland':{n:'Suiza',t:'hoy',lv:2,m:'Oro',d:'Refinerías de oro; gran comprador del oro ecuatoriano.',r:[PB,PP,PA,[-45,30],GI,[8.9,44.4],[8.5,47.3]]},
-'United States of America':{n:'Estados Unidos',t:'hoy',lv:2,m:'Oro',d:'Los envíos subieron 33,4% interanual en el segundo trimestre de 2026.',r:[PB,PP,PA,[-74,40.6]]},
-'Bulgaria':{t:'hoy',lv:1,m:'Concentrados',d:'Fundiciones de cobre; destino creciente en 2026.',r:[PB,PP,PA,[-45,30],GI,SI,[26.2,40.1],[27.9,43.2]]},
-'South Korea':{n:'Corea del Sur',t:'hoy',lv:1,m:'Concentrados',d:'Envíos con fuerte alza en 2026; mercado con espacio para crecer.',r:[PB,[-150,15],[129,35.1]]},
-'India':{t:'hoy',lv:1,m:'Oro',d:'Mercado relevante de oro; puede recuperar peso.',r:[PB,PP,PA,[-45,30],GI,SI,SU,RS,BA,[65,14],[72.8,18.9]]},
-'United Arab Emirates':{n:'Emiratos Árabes',t:'hoy',lv:1,m:'Oro',d:'Centro de comercio de oro en Dubái.',r:[PB,PP,PA,[-45,30],GI,SI,SU,RS,BA,[58,21],[55.3,25.3]]},
-'Canada':{n:'Canadá',t:'hoy',lv:1,m:'Oro y plata',d:'Sede de Lundin Gold; mercado de refinación.',r:[PB,[-110,20],[-123.1,49.2]]},
-'Japan':{n:'Japón',t:'fut',lv:2,m:'Cobre',d:'Potencial: fundiciones que buscan diversificar proveedores frente a Chile y Perú.',r:[PB,[-150,18],[139.7,35.4]]},
-'Germany':{n:'Alemania',t:'fut',lv:2,m:'Cobre y minerales críticos',d:'Potencial: la Unión Europea necesita cobre para su transición energética y tiene acuerdo comercial con Ecuador.',r:[PB,PP,PA,[-45,35],[-5,48],[8.5,53.9]]}};
-const UP={'South Korea':1,'India':1,'China':1};
+const MD={"yrs":["1965","1966","1967","1968","1969","1970","1971","1972","1973","1974","1975","1976","1977","1978","1979","1980","1981","1982","1983","1984","1985","1986","1987","1988","1989","1990","1991","1992","1993","1994","1995","1996","1997","1998","1999","2000","2001","2002","2003","2004","2005","2006","2007","2008","2009","2010","2011","2012","2013","2014","2015","2016","2017","2018","2019","2020","2021","2022","2023","2024"],"vab":[2.3,2.9,2.6,3.5,5.2,3.8,4.5,5.5,10.7,12.9,17.9,18.7,26.7,28.4,32.3,39.7,59.0,57.4,95.7,83.4,98.8,122.6,119.7,170.3,121.5,139.0,121.0,124.0,227.9,247.1,302.4,356.2,210.3,115.1,90.6,88.1,91.9,120.7,124.6,130.4,129.8,142.4,145.7,167.9,193.4,155.6,204.9,252.1,259.2,292.4,278.3,370.7,380.9,347.7,360.4,709.5,1428.1,1701.3,2064.7,1950.2],"sh":[0.1,0.12,0.1,0.14,0.16,0.14,0.17,0.18,0.27,0.2,0.23,0.21,0.24,0.24,0.22,0.22,0.27,0.29,0.55,0.49,0.57,0.82,0.89,1.39,0.92,0.93,0.74,0.71,1.24,1.12,1.27,1.44,0.76,0.42,0.48,0.5,0.4,0.45,0.4,0.37,0.32,0.31,0.29,0.27,0.32,0.23,0.26,0.29,0.27,0.28,0.29,0.38,0.36,0.32,0.33,0.74,1.33,1.46,1.71,1.58],"gr":[null,0.1,-10.1,15.8,13.7,0.7,6.5,-4.9,19.9,26.0,15.4,5.7,16.2,-9.6,8.1,1.9,22.8,0.5,63.3,27.5,0.5,15.3,2.0,21.0,-0.8,8.4,0.0,4.1,3.0,1.0,16.5,21.0,-34.8,-41.7,-1.5,24.9,-2.3,11.1,4.2,5.2,2.9,4.1,2.9,18.7,-6.5,4.4,3.9,14.9,7.1,11.0,-0.2,2.3,7.2,-1.7,2.8,71.2,49.6,22.8,1.5,-15.9],"exp":{"2013":{"ESTADOS UNIDOS":317.9,"SUIZA":79.2,"CANADÁ":37.0,"CHINA":24.6,"PERÚ":17.8,"COLOMBIA":11.6,"JAPÓN":1.2},"2014":{"ESTADOS UNIDOS":893.4,"SUIZA":60.5,"CHINA":51.9,"CANADÁ":36.4,"COLOMBIA":14.5,"HONG KONG":7.4,"PERÚ":6.4,"PANAMÁ":4.5,"ESPAÑA":1.3},"2015":{"ESTADOS UNIDOS":590.1,"CHINA":62.5,"INDIA":43.6,"SUIZA":27.3,"CANADÁ":19.8,"COLOMBIA":12.5,"ESPAÑA":1.4},"2016":{"ESTADOS UNIDOS":246.9,"CHINA":67.8,"COLOMBIA":14.0,"SUIZA":10.6,"PERÚ":3.1,"BÉLGICA":2.8,"CANADÁ":2.6,"EMIRATOS ÁRABES UNIDOS":2.2},"2017":{"ESTADOS UNIDOS":150.9,"CHINA":77.7,"PERÚ":12.1,"COLOMBIA":5.6,"INDIA":5.4,"BÉLGICA":4.7,"TURQUÍA":3.6,"SUIZA":3.2,"EMIRATOS ÁRABES UNIDOS":2.8,"ALEMANIA":2.1,"ITALIA":2.0,"MÉXICO":1.2},"2018":{"ESTADOS UNIDOS":137.2,"CHINA":82.1,"ITALIA":25.3,"PERÚ":24.6,"SUIZA":3.6,"EMIRATOS ÁRABES UNIDOS":2.3,"TURQUÍA":1.5,"COREA (SUR), REPÚBLICA DE":1.0,"ESPAÑA":1.0},"2019":{"ESTADOS UNIDOS":162.5,"CHINA":80.3,"PERÚ":27.9,"FINLANDIA":20.8,"ITALIA":18.8,"SUIZA":8.3,"EMIRATOS ÁRABES UNIDOS":3.3,"INDIA":1.1,"TAIWÁN":1.0},"2020":{"CHINA":338.2,"FINLANDIA":230.3,"ESTADOS UNIDOS":229.6,"SUIZA":141.0,"PERÚ":39.1,"BULGARIA":29.7,"ALEMANIA":28.4,"ITALIA":6.5,"COLOMBIA":2.4,"EMIRATOS ÁRABES UNIDOS":2.1,"ESPAÑA":1.1},"2021":{"CHINA":946.3,"SUIZA":254.7,"ESTADOS UNIDOS":239.2,"FINLANDIA":191.0,"TAIWÁN":134.7,"PERÚ":67.5,"CANADÁ":58.9,"BULGARIA":55.7,"ALEMANIA":52.1,"EMIRATOS ÁRABES UNIDOS":44.5,"ITALIA":19.3,"INDIA":15.8,"COLOMBIA":5.4,"PAÍSES BAJOS (HOLANDA)":3.5,"ESPAÑA":2.7},"2022":{"CHINA":1395.0,"ESTADOS UNIDOS":309.1,"SUIZA":286.1,"FINLANDIA":170.7,"EMIRATOS ÁRABES UNIDOS":147.6,"CANADÁ":115.8,"TAIWÁN":67.8,"PERÚ":62.6,"INDIA":56.7,"ALEMANIA":55.9,"BULGARIA":52.8,"ITALIA":28.2,"MÉXICO":15.6,"COLOMBIA":4.8,"MALASIA":4.5,"JAPÓN":1.3},"2023":{"CHINA":1365.5,"EMIRATOS ÁRABES UNIDOS":457.9,"ESTADOS UNIDOS":352.2,"SUIZA":332.7,"INDIA":243.2,"FINLANDIA":159.2,"CANADÁ":123.9,"TAIWÁN":83.7,"ALEMANIA":63.0,"MÉXICO":53.2,"BULGARIA":51.4,"PERÚ":23.4,"COLOMBIA":5.7,"ITALIA":4.9,"MALASIA":2.5},"2024":{"CHINA":1384.6,"SUIZA":440.6,"ESTADOS UNIDOS":421.8,"FINLANDIA":216.2,"EMIRATOS ÁRABES UNIDOS":109.9,"CANADÁ":86.5,"BULGARIA":84.0,"TAIWÁN":71.6,"ALEMANIA":69.1,"PERÚ":66.1,"INDIA":56.2,"COREA (SUR), REPÚBLICA DE":30.2,"MÉXICO":29.5,"COLOMBIA":6.3},"2025":{"CHINA":1950.7,"SUIZA":618.9,"ESTADOS UNIDOS":514.2,"FINLANDIA":429.4,"CANADÁ":195.6,"PERÚ":145.1,"ALEMANIA":108.9,"BULGARIA":78.4,"TAIWÁN":62.0,"COREA (SUR), REPÚBLICA DE":41.6,"COLOMBIA":6.4,"EMIRATOS ÁRABES UNIDOS":6.0,"MÉXICO":4.4},"2026":{"CHINA":1867.0,"SUIZA":544.6,"ESTADOS UNIDOS":468.4,"FINLANDIA":368.1,"PERÚ":146.8,"COREA (SUR), REPÚBLICA DE":119.6,"ALEMANIA":102.4,"BULGARIA":92.7,"CANADÁ":64.3,"INDIA":54.6,"TAIWÁN":10.2,"COLOMBIA":2.8}}};
+const ch2el=document.getElementById('c2');let V='usd',ch2;
+function pib(){const lab=MD.yrs,dat=V==='usd'?MD.vab:V==='sh'?MD.sh:MD.gr;const fmt=V==='usd'?(v=>'$'+Math.round(v).toLocaleString('es-EC')+'M'):V==='sh'?(v=>v.toFixed(2)+'%'):(v=>(v>0?'+':'')+v.toFixed(1)+'%');
+const col=V==='gr'?dat.map(v=>v==null?'#ccc':v<0?'#b3471d':'#9aa600'):'#3f4c0a';
+if(ch2)ch2.destroy();
+ch2=new Chart(ch2el,{type:V==='gr'?'bar':'line',data:{labels:lab,datasets:[{data:dat,borderColor:'#3f4c0a',backgroundColor:V==='gr'?col:'rgba(199,212,13,.25)',fill:V!=='gr',borderWidth:2.5,pointRadius:0,tension:.2}]},
+options:{responsive:true,maintainAspectRatio:false,interaction:{mode:'index',intersect:false},plugins:{legend:{display:false},tooltip:{callbacks:{label:c=>c.raw==null?'s/d':fmt(c.raw)}}},scales:{x:{ticks:{color:TX,maxRotation:0,autoSkip:true,maxTicksLimit:10},grid:{display:false}},y:{ticks:{color:TX,callback:v=>V==='usd'?'$'+v.toLocaleString('es-EC'):v+'%'},grid:{color:GR}}}}});}
+document.querySelectorAll('[data-v]').forEach(b=>b.onclick=()=>{V=b.dataset.v;document.querySelectorAll('[data-v]').forEach(x=>x.classList.toggle('on',x===b));pib();});
+pib();
+
+const PB=[-80.0,-3.26],PP=[-79.5,8.8],PA=[-79.9,9.6],GI=[-6,36],SI=[15,36.5],SU=[32.4,31.2],RS=[38,20],BA=[43.4,12.5],EU=[-45,35],CH=[-5,48];
+const C={'CHINA':['China',[PB,[-150,10],[121.5,31.2]]],'SUIZA':['Switzerland',[PB,PP,PA,[-45,30],GI,[8.9,44.4],[8.5,47.3]]],'ESTADOS UNIDOS':['United States of America',[PB,PP,PA,[-74,40.6]]],
+'FINLANDIA':['Finland',[PB,PP,PA,EU,CH,[3,52],[8,57.5],[12,56],[19,58.5],[21.6,61.5]]],'CANADÁ':['Canada',[PB,[-110,20],[-123.1,49.2]]],'PERÚ':['Peru',[PB,[-81.6,-6],[-77.15,-12.05]]],
+'ALEMANIA':['Germany',[PB,PP,PA,EU,CH,[8.5,53.9]]],'BULGARIA':['Bulgaria',[PB,PP,PA,[-45,30],GI,SI,[26.2,40.1],[27.9,43.2]]],'COREA (SUR), REPÚBLICA DE':['South Korea',[PB,[-150,15],[129,35.1]]],
+'INDIA':['India',[PB,PP,PA,[-45,30],GI,SI,SU,RS,BA,[65,14],[72.8,18.9]]],'EMIRATOS ÁRABES UNIDOS':['United Arab Emirates',[PB,PP,PA,[-45,30],GI,SI,SU,RS,BA,[58,21],[55.3,25.3]]],
+'TAIWÁN':['Taiwan',[PB,[-150,14],[120.3,22.6]]],'ITALIA':['Italy',[PB,PP,PA,[-45,30],GI,[8.9,44.4]]],'BÉLGICA':['Belgium',[PB,PP,PA,EU,CH,[4.4,51.2]]],'COLOMBIA':['Colombia',[PB,[-77,3.9]]],
+'JAPÓN':['Japan',[PB,[-150,18],[139.7,35.4]]],'PAÍSES BAJOS (HOLANDA)':['Netherlands',[PB,PP,PA,EU,CH,[4.1,51.9]]],'ESPAÑA':['Spain',[PB,PP,PA,[-45,32],[-6.3,36.5]]],'MÉXICO':['Mexico',[PB,[-104.3,19]]],'PANAMÁ':['Panama',[PB,PP]],
+'MALASIA':['Malaysia',[PB,[-150,5],[101.4,3]]],'TURQUÍA':['Turkey',[PB,PP,PA,[-45,30],GI,SI,[29,41]]],'HONG KONG':['China',[PB,[-150,12],[114.2,22.3]]]};
+const POT={'JAPÓN':'Fundiciones de cobre que buscan diversificar proveedores frente a Chile y Perú.','COREA (SUR), REPÚBLICA DE':'Ya entró al top 6 en 2026 (3,1%); puede crecer con más concentrado de cobre.','INDIA':'Gran consumidor de oro; llegó a USD 243 millones en 2023 y luego cayó.','ALEMANIA':'Compra 2,6% en 2025; la Unión Europea busca cobre para su transición energética.'};
+const nice=k=>k.replace('COREA (SUR), REPÚBLICA DE','Corea del Sur').replace('PAÍSES BAJOS (HOLANDA)','Países Bajos').toLowerCase().replace(/(^|\s)\S/g,m=>m.toUpperCase());
+const WR=['#f4f6e4','#e2e98f','#c7d40d','#8a9600','#3f4c0a'];
 const EC='#1b2016',FU='#5a48c4',BG='#eef0e2';
-let M='hoy';
+let M='hoy',WY='2025';
 const proj=d3.geoNaturalEarth1().rotate([100,0]).fitSize([600,320],{type:'Sphere'});
 const path=d3.geoPath(proj);
 const w=d3.select('#w').append('svg').attr('viewBox','0 0 600 320').attr('width','100%');
 w.append('path').attr('d',path({type:'Sphere'})).attr('fill','#f2f7fa');
 const gC=w.append('g'),gR=w.append('g'),gB=w.append('g');
-const nm=k=>D[k].n||k;
+const byName={};Object.entries(C).forEach(([k,v])=>{if(!byName[v[0]])byName[v[0]]=k;});
 d3.json('https://cdn.jsdelivr.net/npm/world-atlas@2/countries-110m.json').then(x=>{
-gC.selectAll('path').data(topojson.feature(x,x.objects.countries).features).join('path').attr('d',path).attr('stroke','#fff').attr('stroke-width',.4).style('cursor','pointer').on('click',(e,d)=>{if(D[d.properties.name])sel(d.properties.name);});draw();});
-const fill=n=>{if(n==='Ecuador')return EC;const x=D[n];if(!x)return BG;if(M==='hoy')return x.t==='hoy'?ramp[x.lv+1]:BG;if(x.t==='fut'||UP[n])return FU;return x.t==='hoy'?ramp[1]:BG;};
+gC.selectAll('path').data(topojson.feature(x,x.objects.countries).features).join('path').attr('d',path).attr('stroke','#fff').attr('stroke-width',.4).style('cursor','pointer').on('click',(e,d)=>{const k=byName[d.properties.name];if(k)sel(k);});draw();});
+const tot=y=>Object.values(MD.exp[y]).reduce((a,b)=>a+b,0);
+const lvlOf=sh=>sh>=30?4:sh>=10?3:sh>=3?2:sh>0?1:0;
+function shareMap(y){const t=tot(y),m={};Object.entries(MD.exp[y]).forEach(([k,v])=>{if(C[k]){const n=C[k][0];m[n]=(m[n]||0)+100*v/t;}});return m;}
 let boats=[];
-function draw(){gC.selectAll('path').attr('fill',d=>fill(d.properties.name));gR.selectAll('*').remove();gB.selectAll('*').remove();boats=[];
-const act=Object.keys(D).filter(k=>M==='hoy'?D[k].t==='hoy':(D[k].t==='fut'||UP[k]));
-act.forEach((k,i)=>{const col=M==='hoy'?ramp[D[k].lv+1]:FU;
-const p=gR.append('path').attr('d',path({type:'LineString',coordinates:D[k].r})).attr('fill','none').attr('stroke',col).attr('stroke-width',M==='hoy'?D[k].lv*.8+.6:1.8).attr('stroke-dasharray','4 4');
+function draw(){const sm=shareMap(WY);
+gC.selectAll('path').attr('fill',d=>{const n=d.properties.name;if(n==='Ecuador')return EC;if(M==='fut'){const k=byName[n];if(k&&POT[k])return FU;}return WR[lvlOf(sm[n]||0)];});
+gR.selectAll('*').remove();gB.selectAll('*').remove();boats=[];
+const ranked=Object.entries(MD.exp[WY]).filter(([k])=>C[k]);const t=tot(WY);
+const act=M==='hoy'?ranked.slice(0,6).map(r=>r[0]):Object.keys(POT);
+act.forEach((k,i)=>{const sh=100*(MD.exp[WY][k]||0)/t;const col=M==='hoy'?WR[Math.max(2,lvlOf(sh))]:FU;
+const p=gR.append('path').attr('d',path({type:'LineString',coordinates:C[k][1]})).attr('fill','none').attr('stroke',col).attr('stroke-width',M==='hoy'?Math.max(1,Math.min(4,sh/10+1)):1.8).attr('stroke-dasharray','4 4');
 const b=gB.append('g').style('cursor','pointer').on('click',()=>sel(k));
 b.append('path').attr('d','M-7,0 L7,0 L4,4 L-4,4 Z').attr('fill',AZ);
-b.append('path').attr('d','M0,-1 L0,-8 L6,-1.5 Z').attr('fill',col);
-boats.push({el:b,p:p.node(),o:i*.13});});
+b.append('path').attr('d','M0,-1 L0,-8 L6,-1.5 Z').attr('fill',M==='hoy'?'#c7d40d':FU);
+boats.push({el:b,p:p.node(),o:i*.15});});
 const pb=proj(PB);gB.append('circle').attr('cx',pb[0]).attr('cy',pb[1]).attr('r',5).attr('fill',EC).attr('stroke','#fff');
-document.getElementById('lg2').innerHTML=(M==='hoy'?[['Ecuador',EC],['Comprador principal',ramp[4]],['Comprador importante',ramp[3]],['Comprador secundario',ramp[2]]]:[['Ecuador',EC],['Potencial o a crecer',FU],['Comprador actual',ramp[1]]]).map(z=>`<span><i style="background:${z[1]}"></i>${z[0]}</span>`).join('');
-document.getElementById('dl').innerHTML=act.map(k=>`<li data-k="${k}"><span style="flex:1">${nm(k)}</span><span style="color:var(--mut)">${D[k].m}</span></li>`).join('');
+document.getElementById('lg2').innerHTML=(M==='hoy'?[['Ecuador',EC],['30% o más',WR[4]],['10–30%',WR[3]],['3–10%',WR[2]],['Menos de 3%',WR[1]]]:[['Ecuador',EC],['Podría comprar más',FU]]).map(z=>`<span><i style="background:${z[1]}"></i>${z[0]}</span>`).join('');
+const rows=M==='hoy'?ranked.slice(0,10):Object.keys(POT).map(k=>[k,MD.exp[WY][k]||0]);
+document.getElementById('dl').innerHTML=rows.map(([k,v],i)=>`<li data-k="${k}">${M==='hoy'?`<b>${i+1}</b>`:''}<span style="flex:1">${nice(k)}</span><span style="color:var(--mut);white-space:nowrap">$${Math.round(v).toLocaleString('es-EC')}M · ${(100*v/t).toFixed(1)}%</span></li>`).join('');
 document.querySelectorAll('[data-k]').forEach(r=>r.onclick=()=>sel(r.dataset.k));
-document.getElementById('mh').classList.toggle('on',M==='hoy');document.getElementById('mf').classList.toggle('on',M==='fut');}
-function sel(k){const x=D[k];const tag=x.t==='fut'?'Mercado potencial':(M==='fut'&&UP[k]?'Comprador actual con espacio para crecer':'Comprador actual');
-document.getElementById('info2').innerHTML='<b>'+nm(k)+'</b> · '+tag+' · '+x.m+'<br>'+x.d;}
+document.getElementById('mh').classList.toggle('on',M==='hoy');document.getElementById('mf').classList.toggle('on',M==='fut');
+document.getElementById('wyo').textContent=WY==='2026'?'2026*':WY;}
+function sel(k){const v=MD.exp[WY][k]||0,t=tot(WY);const hist=MD.yrs.filter(()=>0);
+let txt='<b>'+nice(k)+'</b> · '+(WY==='2026'?'ene–sep 2026':WY)+': $'+Math.round(v).toLocaleString('es-EC')+' millones ('+(100*v/t).toFixed(1)+'% del total)';
+if(POT[k])txt+='<br>'+POT[k];
+const serie=Object.keys(MD.exp).map(y=>y+': $'+Math.round(MD.exp[y][k]||0)+'M').join(' · ');
+document.getElementById('info2').innerHTML=txt+'<br><span style="font-size:13px;color:var(--mut)">'+serie+'</span>';}
 const still=matchMedia('(prefers-reduced-motion: reduce)').matches;
-d3.timer(t=>{boats.forEach(b=>{const L=b.p.getTotalLength();const f=still?.6:((t/10000)+b.o)%1;const a=b.p.getPointAtLength(f*L),c=b.p.getPointAtLength(Math.min(L,f*L+1));b.el.attr('transform',`translate(${a.x},${a.y}) scale(${c.x<a.x?-1:1},1)`);});});
+d3.timer(tt=>{boats.forEach(b=>{const L=b.p.getTotalLength();const f=still?.6:((tt/10000)+b.o)%1;const a=b.p.getPointAtLength(f*L),c=b.p.getPointAtLength(Math.min(L,f*L+1));b.el.attr('transform',`translate(${a.x},${a.y}) scale(${c.x<a.x?-1:1},1)`);});});
 document.getElementById('mh').onclick=()=>{M='hoy';draw();};
 document.getElementById('mf').onclick=()=>{M='fut';draw();};
+document.getElementById('wy').oninput=e=>{WY=String(e.target.value);draw();};
 chart();
 }
 </script>

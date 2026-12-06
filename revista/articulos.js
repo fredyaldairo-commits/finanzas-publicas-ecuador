@@ -7,7 +7,7 @@ window.ARTICULOS = [
     secciones: ["Economía", "Minería", "Comercio exterior"],
     fecha: "5 de diciembre de 2026",
     autor: "Freddy Ortega",
-    resumen: "En diez años las exportaciones mineras se multiplicaron casi por doce y llegaron a un récord de USD 4.163 millones en 2025. Pero el auge depende de dos minas en Zamora Chinchipe, del precio del oro y el cobre, y de un comprador principal: China.",
+    resumen: "En diez años las exportaciones mineras se multiplicaron casi por doce y llegaron a un récord de USD 4.163 millones en 2025. El PIB minero llegó a su máximo histórico en 2023 (1,71% del PIB), pero el auge depende de dos minas en Zamora Chinchipe, del precio del oro y el cobre, y de China, que compra casi la mitad.",
     url: "../mineria/",
     portada: "mina",
     imagen: "img/mineria.jpg"
